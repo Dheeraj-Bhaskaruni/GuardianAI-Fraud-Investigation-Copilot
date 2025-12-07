@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# ML Artifacts (Too large for git, usually)
+**/models/*.pkl
+**/models/*.pt
+**/data/raw/
+**/data/processed/
+mlruns/
+*csv
+# Snowflake / Credentials
+
+snowflake_service.yml
+*.pem
+*.key

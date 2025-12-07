@@ -1,0 +1,36 @@
+project_name: "GuardianAI"
+version: "1.0.0"
+
+data:
+  raw_path: "data/raw/transactions.csv"
+  processed_path: "data/processed/features.parquet"
+  test_size: 0.2
+  random_state: 42
+
+model:
+  type: "xgboost"
+  params:
+    n_estimators: 100
+    max_depth: 5
+    learning_rate: 0.1
+  threshold: 0.75
+
+vector_db:
+  host: "localhost"
+  port: 6333
+  collection_name: "fraud_history"
+  embedding_model: "all-MiniLM-L6-v2"
+  vector_size: 384
+
+llm:
+  provider: "openai" # or "ollama"
+  model_name: "gpt-4o-mini"
+  temperature: 0.2
+
+mlflow:
+  tracking_uri: "file:./mlruns"
+  experiment_name: "fraud_detection_v1"
+
+api:
+  host: "0.0.0.0"
+  port: 8000

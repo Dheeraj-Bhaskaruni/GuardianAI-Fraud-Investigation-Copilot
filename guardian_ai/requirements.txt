@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn==1.6.1
+xgboost==2.1.4
+sentence-transformers
+qdrant-client
+mlflow
+pyyaml
+pydantic
+pytest
+requests
+streamlit
+plotly
+openai
